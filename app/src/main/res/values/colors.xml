@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 파란색 테마 -->
+    <color name="blue_200">#FF90CAF9</color>
+    <color name="blue_500">#FF2196F3</color>
+    <color name="blue_700">#FF1976D2</color>
+    <color name="blue_900">#FF0D47A1</color>
+    
+    <!-- 기존 색상 (호환성 유지) -->
+    <color name="purple_200">#FF90CAF9</color>
+    <color name="purple_500">#FF2196F3</color>
+    <color name="purple_700">#FF1976D2</color>
+    <color name="teal_200">#FF80DEEA</color>
+    <color name="teal_700">#FF00838F</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 런처 아이콘 배경색 -->
+    <color name="ic_launcher_background">#FF2196F3</color>
+    
+    <!-- Tab 색상 -->
+    <color name="tab_background">#F5F5F5</color>
+    <color name="tab_text_selected">#FF2196F3</color>
+    <color name="tab_text_unselected">#757575</color>
+    <color name="tab_indicator">#FF2196F3</color>
+</resources>
+

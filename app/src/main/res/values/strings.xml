@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">초중고 영단어장</string>
+    <string name="tab_recommend">암기할 단어</string>
+    <string name="tab_memorized">암기한 단어</string>
+    <string name="word">단어</string>
+    <string name="meaning">의미</string>
+    <string name="example">예문</string>
+    <string name="check_memorized">암기 완료</string>
+    <string name="sort_alphabetical">알파벳순</string>
+    <string name="sort_date">요일순</string>
+    <string name="reset">초기화</string>
+    <string name="reset_confirmation">정말로 암기한 단어 목록을 초기화하시겠습니까?</string>
+    <string name="yes">예</string>
+    <string name="no">아니오</string>
+    <string name="no_words_memorized">암기한 단어가 없습니다.</string>
+</resources>
+

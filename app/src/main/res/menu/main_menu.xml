@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!-- 추천 단어 탭: 갱신 버튼 -->
+    <item
+        android:id="@+id/menu_refresh"
+        android:title="갱신"
+        android:icon="@android:drawable/ic_menu_rotate"
+        app:showAsAction="ifRoom" />
+    
+    <!-- 암기한 단어 탭: 새로고침 버튼 -->
+    <item
+        android:id="@+id/menu_refresh_memorized"
+        android:title="새로고침"
+        android:icon="@android:drawable/ic_menu_rotate"
+        app:showAsAction="ifRoom" />
+    
+    <!-- 암기한 단어 탭: 초기화 버튼 -->
+    <item
+        android:id="@+id/menu_reset"
+        android:title="초기화"
+        android:icon="@android:drawable/ic_menu_delete"
+        app:showAsAction="ifRoom" />
+</menu>
+
